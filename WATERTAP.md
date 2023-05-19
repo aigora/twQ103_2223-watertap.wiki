@@ -2,7 +2,7 @@
  
 Al iniciar el programa, lo primero que pide es el nombre y el apellido para dirigirse al usuario. Te da una breve explicación de cómo funciona el programa y seguidamente te da opciones para que lo puedas poner en funcionamiento.    
   El objetivo de nuestro programa es tener a disposición de una manera sencilla todos los datos de las fuentes del barrio de Lavapiés. Desde el principio teníamos claro que queríamos hacer la media, mediana, comparaciones como el máximo, el mínimo, ordenar todos los datos e incluso que el usuario pueda introducir nuevos datos. Pero a medida que avanzábamos con este proyecto, se nos fueron ocurriendo ideas como analizar la dispersión o poder buscar datos concretos.    
-     El programa gira en torno a un menú principal de opciones para analizar los datos de las fuentes del barrio de Lavapiés. Dicho menú consta de 8 opciones:     
+     El programa gira en torno a un **menú principal** de opciones para analizar los datos de las fuentes del barrio de Lavapiés. Dicho menú consta de 8 opciones:     
 **AÑADIR NUEVOS DATOS**:      
   En esta opción principalmente se puede elegir guardar los datos para poder utilizarlos en las siguientes opciones. Para poder manejar esos datos, se pide el año, el mes y ya los datos de pH, conductividad, turbidez y coliformes que quieres introducir. Si se decide almacenar los datos, se hace en un vector de estructuras.   
 
