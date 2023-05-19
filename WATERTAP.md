@@ -30,4 +30,5 @@ Se da a elegir de que dato quieres mostrar su máximo, mínimo, comparar entre f
 Se imprime por pantalla si la correlación es significativa y el porcentaje aproximado de fiabilidad, a parte del resultado esperado.    
 Cambios entre meses:
 
-**IMPRIMIR TODOS LOS DATOS POR PANTALLA**:
+**IMPRIMIR TODOS LOS DATOS POR PANTALLA**:   
+  Se pueden imprimir tanto ordenados por fecha, en cualquier orden o por número de fuente. 
